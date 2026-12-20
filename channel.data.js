@@ -1,6 +1,6 @@
 /* build_channel.py가 만든다. 손으로 고치지 않는다. */
 window.HANEULGORAE_DATA = {
- "generatedAt": "2026-12-20 11:23",
+ "generatedAt": "2026-12-20 11:31",
  "checkedAt": "2026-12-20 11:23",
  "channelUrl": "https://www.youtube.com/channel/UC20kjUpeJ31peMdbGTALyvg",
  "categories": [
