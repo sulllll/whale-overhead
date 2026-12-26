@@ -1,7 +1,7 @@
 /* build_channel.py가 만든다. 손으로 고치지 않는다. */
 window.HANEULGORAE_DATA = {
- "generatedAt": "2026-12-20 11:31",
- "checkedAt": "2026-12-20 11:23",
+ "generatedAt": "2026-12-26 12:33",
+ "checkedAt": "2026-12-26 12:33",
  "channelUrl": "https://www.youtube.com/channel/UC20kjUpeJ31peMdbGTALyvg",
  "categories": [
   {
@@ -85,6 +85,39 @@ window.HANEULGORAE_DATA = {
  "decisions": [],
  "entries": [
   {
+   "id": "v-HDQqMsMnnzo",
+   "type": "video",
+   "category": "published",
+   "state": "공개",
+   "title": "[playlist] You Can Breathe Here",
+   "name": "You Can Breathe Here",
+   "videoId": "HDQqMsMnnzo",
+   "date": "2026-12-26 12:31",
+   "created_date": "2026-12-26",
+   "seconds": 3727,
+   "views": 0,
+   "subject": "숨 참는 굴다리. 지친 남자가 굴다리를 지나 하늘의 바다를 만난다. 45초 드라마 뒤 바다가 움직이는 고리 17번, 1시간 2분 7초 2K",
+   "music": "E 단조에서 G 장조, 61 BPM 3/4, 여린 피아노와 현",
+   "line": "He held his breath through the underpass every night. Tonight the sea was where the sky had been. He breathed in.",
+   "thumb": "thumb/HDQqMsMnnzo.jpg",
+   "moods": [
+    "신비",
+    "우울감",
+    "편안함"
+   ],
+   "light": "밤 11시 40분, 비 온 뒤 푸른 물빛",
+   "links": [
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=HDQqMsMnnzo"
+    }
+   ],
+   "primary_href": "https://www.youtube.com/watch?v=HDQqMsMnnzo",
+   "statuses": [
+    "공개"
+   ]
+  },
+  {
    "id": "v-tF5ofstzywQ",
    "type": "video",
    "category": "published",
@@ -95,7 +128,7 @@ window.HANEULGORAE_DATA = {
    "date": "2026-12-20 09:00",
    "created_date": "2026-12-20",
    "seconds": 3600,
-   "views": 4,
+   "views": 51,
    "subject": "여덟 번째 전봇대. 해 질 녘 골목 위 혹등고래와 아이. 42초 오프닝 뒤 고래 반복 영상, 1시간 2K",
    "music": "본곡 237초, 432 Hz, 부드러운 피아노와 흐린 전자 배경",
    "line": "Eleven poles on the way home. I counted seven. Then the whale came.",
@@ -127,7 +160,7 @@ window.HANEULGORAE_DATA = {
    "date": "2026-12-19 11:19",
    "created_date": "2026-12-19",
    "seconds": 3600,
-   "views": 10,
+   "views": 18,
    "subject": "장서각(나선 도서관), 촛불, 떠다니는 책장, 빛나는 나방. 48초 오프닝 뒤 정지 그림, 1시간",
    "music": "D 리디안 60 BPM, 펠트 피아노",
    "line": "A page came loose. It fell a long way. It never landed.",
@@ -160,7 +193,7 @@ window.HANEULGORAE_DATA = {
    "date": "2026-12-17 22:13",
    "created_date": "2026-12-17",
    "seconds": 3600,
-   "views": 235,
+   "views": 294,
    "subject": "작업 이름 거꾸로 내리는 이슬. 이슬 맺힌 초원과 유리탑, 그 앞의 작은 두 사람. 오프닝 뒤 정지 그림, 1시간",
    "music": "G 리디안 60 BPM, 펠트 피아노·현",
    "line": "summer goes on without us.",
@@ -194,7 +227,7 @@ window.HANEULGORAE_DATA = {
    "date": "2026-12-13 19:22",
    "created_date": "2026-12-13",
    "seconds": 3600,
-   "views": 95,
+   "views": 96,
    "subject": "안개 속 숲, 피아노",
    "music": "",
    "line": "The forest disappears into the mist. The piano keeps playing.",
@@ -405,6 +438,28 @@ window.HANEULGORAE_DATA = {
    "light": "해 질 녘, 가로등",
    "direction": "본곡 237초, 432 Hz, 부드러운 피아노와 흐린 전자 배경",
    "owner": "v-tF5ofstzywQ",
+   "created_date": "",
+   "links": [],
+   "primary_href": "",
+   "statuses": [
+    "영상 있음"
+   ]
+  },
+  {
+   "id": "t-숨참는굴다리",
+   "type": "topic",
+   "category": "done",
+   "state": "영상 있음",
+   "title": "숨 참는 굴다리",
+   "picture": "굴다리 아치 너머 하늘이 있던 자리에 바다가 있고, 젖은 길에 남자와 자전거가 서 있다",
+   "moods": [
+    "신비",
+    "우울감",
+    "편안함"
+   ],
+   "light": "밤 11시 40분, 비 온 뒤 푸른 물빛",
+   "direction": "E 단조에서 G 장조, 61 BPM 3/4, 여린 피아노와 현",
+   "owner": "v-HDQqMsMnnzo",
    "created_date": "",
    "links": [],
    "primary_href": "",
